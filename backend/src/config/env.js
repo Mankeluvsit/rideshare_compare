@@ -8,5 +8,5 @@ dotenv.config();
 export const env = {
   port: Number(process.env.PORT || 4000),
   jwtSecret: process.env.JWT_SECRET || 'dev-secret',
-  databasePath: process.env.DATABASE_PATH || './backend/data/rideshare.db'
+  databasePath: process.env.DATABASE_PATH || './data/rideshare.db'
 };
