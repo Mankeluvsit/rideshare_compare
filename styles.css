@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(140deg, #0f172a, #111827);
+  min-height: 100vh;
+  color: #f8fafc;
+}
+
+.app {
+  width: min(900px, 92vw);
+  margin: 2rem auto;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+h1 {
+  margin: 0;
+}
+
+.subtitle {
+  color: #cbd5e1;
+  margin-top: 0.5rem;
+}
+
+.search-form {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+label {
+  display: grid;
+  gap: 0.4rem;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+}
+
+input,
+select,
+button {
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: #0b1220;
+  color: #f8fafc;
+  font: inherit;
+}
+
+button {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+.status {
+  min-height: 1.25rem;
+  color: #93c5fd;
+}
+
+.results {
+  display: grid;
+  gap: 1rem;
+}
+
+.repo-card {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.repo-link {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.repo-link:hover {
+  text-decoration: underline;
+}
+
+.repo-description {
+  color: #cbd5e1;
+}
+
+.repo-meta {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #bfdbfe;
+  font-size: 0.9rem;
+}
